@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoFigure"
+  short_description: "Generate editable scientific figures with AutoFigure"
+  default_prompt: "Use $autofigure to generate an editable scientific figure from this description."
